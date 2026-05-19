@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Model weights (large files)
+checkpoints/
+models/
+models_dhagan/
+*.pth
+*.onnx
+*.onnx.data
+
+# Training samples & generated outputs
+samples/
+data/
+
+# Comparison results (generated images)
+comparison_results/
+comparison_results_details/
+
+# Logs
+log_*.txt
+
+# Claude
+.claude/
+
+# Unused configs
+configs/train_euvp.yaml
+configs/train_ufo.yaml
+configs/train_uieb.yaml
+configs/train_uw_data.yaml
+
+# Baseline models (not part of DHA-GAN contribution)
+nets/funiegan.py
+nets/HAAMGAN.py
+nets/waternet.py
+nets/uwcnn.py
+nets/ugan.py
+nets/pix2pix.py
+nets/udcp.py
+
+# Ablation variants
+nets/dhaganv2.py
+nets/dhaganv3.py
+train_dhaganv2.py
+train_dhaganv3.py
+
+# Other non-essential scripts
+make_comparison.py
+gradio_app.py
+export_onnx.py
+test_all_models.py
+test_batch_eval.py
+test_clahe.py
+test_eval_data_ugan.py
+onnx/result.png
+Evaluation/README.md
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

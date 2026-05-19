@@ -1,0 +1,13 @@
+
+# dataset info
+dataset_name: "UIEB-100"
+dataset_path: "../dataset/UIEB-100/"
+
+# image info
+chans: 3
+im_width: 256
+im_height: 256
+
+# other params
+val_interval: 1000 # steps
+ckpt_interval: 1  # epochs
